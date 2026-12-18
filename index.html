@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bottle Spin Game | Made by NTK</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="logo">🍾 BOTTLE SPIN</div>
+      <p class="subtitle">The Ultimate Party Game</p>
+    </header>
+
+    <section class="settings">
+      <h2>Game Settings</h2>
+
+      <div class="setting-row">
+        <label for="playerCount">Number of Players</label>
+        <select id="playerCount">
+          <option value="2">2 Players</option>
+          <option value="3">3 Players</option>
+          <option value="4">4 Players</option>
+          <option value="5">5 Players</option>
+          <option value="6" selected>6 Players</option>
+        </select>
+      </div>
+
+      <div id="nameInputs" class="name-grid"></div>
+
+      <button id="saveNames" class="save-btn">SAVE PLAYERS</button>
+    </section>
+
+    <main>
+      <div class="game-heading">
+        <h2>Spin the Bottle</h2>
+        <p>Who will the bottle choose?</p>
+      </div>
+
+      <div class="table-area">
+        <div class="table">
+          <div class="table-center"></div>
+          <div id="playerSeats" class="player-seats"></div>
+
+          <div class="bottle" id="bottle">
+            <div class="bottle-neck"></div>
+            <div class="bottle-cap"></div>
+            <div class="bottle-body">
+              <div class="bottle-shine"></div>
+              <div class="bottle-label">NTK</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="result" class="result">
+        <span class="result-icon">🎯</span>
+        <h2>Ready to Play?</h2>
+        <p>Press SPIN to find the winner!</p>
+      </div>
+
+      <div class="buttons">
+        <button id="spinBtn" class="spin-btn">🍾 SPIN NOW</button>
+        <button id="resetBtn" class="reset-btn">↻ RESET</button>
+      </div>
+
+      <section class="history-section">
+        <h3>🏆 Spin History</h3>
+        <div id="history" class="history">
+          <p class="empty-history">No spins yet</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made with ❤️ by <strong>NTK</strong></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
